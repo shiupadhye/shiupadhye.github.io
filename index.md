@@ -7,7 +7,7 @@ I am a Postdoctoral Scholar in the Department of Psychology at Tufts University,
 I received my PhD in [Language Science](https://www.langsci.uci.edu/) from the University of California - Irvine, where I was advised by [Dr. Richard Futrell](https://sites.socsci.uci.edu/~rfutrell/) and affiliated with the [Language Processing Group](https://langprocgroup.github.io/) and the [meaning lab](https://sites.socsci.uci.edu/~gscontra//meaning/). Before that, I earned my Bachelor’s degree in Cognitive Science with a concentration in Machine Learning and Neural Computation and a minor in Math from the University of California - San Diego. I also spent a year in industry, working on signal processing algorithms for optical sensing across a range of research applications.
 
 ### News
-**March 2027**: I will be presenting a poster on [LLM context ablation reveals that preceding discourse reduces the N400 most when sentence-internal constraint is weakest](https://www.cogneurosociety.org/poster/?id=699) at the Cognitive Neuroscience Society in Boston.
+**March 2027**: I will be presenting a poster on [LLM context ablation reveals that preceding discourse reduces the N400 most when sentence-internal constraint is weakest](https://www.cogneurosociety.org/poster/?id=699) at the annual meeting of the Cognitive Neuroscience Society in Boston.
 
 **April 2027**: I will be presenting a talk on [Large Language Models and Context Ablation Reveal Dissociable Abnormalities in the Use of Discourse and Sentence Context across Dimensions of Thought Disorder] at the annual meeting of the Schizophrenia International Research Society in Montreal.
 
